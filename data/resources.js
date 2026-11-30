@@ -456,6 +456,71 @@ const resources = {
       ],
       "pricing": "paid",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "logoipsum",
+      "title": "Logoipsum",
+      "description": "Logos de relleno gratuitos y realistas para maquetas, landings y presentaciones antes de tener las marcas reales.",
+      "url": "https://logoipsum.com/",
+      "tags": [
+        "Logos",
+        "Placeholder",
+        "SVG"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "brands-of-the-world",
+      "title": "Brands of the World",
+      "description": "Gran archivo comunitario de logos vectoriales de marcas, descargables en AI, EPS, SVG y PDF.",
+      "url": "https://www.brandsoftheworld.com/",
+      "tags": [
+        "Logos",
+        "Vector",
+        "Brands"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "vectorlogozone",
+      "title": "VectorLogoZone",
+      "description": "Logos SVG de marcas tecnológicas en formatos consistentes (icono, horizontal, apilado), listos para usar.",
+      "url": "https://www.vectorlogo.zone/",
+      "tags": [
+        "Logos",
+        "SVG",
+        "Consistent"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "logobook",
+      "title": "Logobook",
+      "description": "Archivo de logos y marcas clásicas y contemporáneas organizado por forma, objeto y diseñador. Ideal como inspiración.",
+      "url": "https://www.logobook.com/",
+      "tags": [
+        "Logos",
+        "Inspiration",
+        "Archive"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "logo-systems",
+      "title": "Logo Systems",
+      "description": "Galería curada de sistemas de identidad: logos y sus variantes en aplicaciones reales.",
+      "url": "https://logosystem.co/",
+      "tags": [
+        "Logos",
+        "Inspiration",
+        "Systems"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ],
   "illustrations": [
@@ -530,18 +595,6 @@ const resources = {
         "Gradients"
       ],
       "pricing": "free"
-    },
-    {
-      "id": "ls-graphics",
-      "title": "Ls.graphics",
-      "description": "Ls.graphics ofrece mockups y ilustraciones de alta calidad para presentaciones profesionales. Su colección incluye recursos tanto gratuitos como premium para diferentes necesidades de diseño.",
-      "url": "https://www.ls.graphics/",
-      "tags": [
-        "Illustrations",
-        "Mockups",
-        "Premium"
-      ],
-      "pricing": "freemium"
     },
     {
       "id": "sapiens",
@@ -1014,6 +1067,45 @@ const resources = {
       ],
       "pricing": "free",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "pixabay-videos",
+      "title": "Pixabay Videos",
+      "description": "Miles de vídeos de stock gratuitos en HD y 4K con la licencia libre de Pixabay.",
+      "url": "https://pixabay.com/videos/",
+      "tags": [
+        "Videos",
+        "Stock",
+        "4K"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "vidsplay",
+      "title": "Vidsplay",
+      "description": "Vídeos de stock HD gratuitos para proyectos personales y comerciales con atribución.",
+      "url": "https://www.vidsplay.com/",
+      "tags": [
+        "Videos",
+        "Stock",
+        "HD"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "vecteezy-videos",
+      "title": "Vecteezy Videos",
+      "description": "Miles de vídeos y clips gratuitos en HD y 4K, con licencia libre y opción premium.",
+      "url": "https://www.vecteezy.com/free-videos",
+      "tags": [
+        "Videos",
+        "Stock",
+        "4K"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
     }
   ],
   "fonts": [
@@ -1573,6 +1665,45 @@ const resources = {
       ],
       "pricing": "free",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "magic-pattern",
+      "title": "Magic Pattern",
+      "description": "Colección de generadores de fondos: gradientes mesh, blobs, patrones CSS y ondas, con exportación a SVG y PNG.",
+      "url": "https://www.magicpattern.design/tools",
+      "tags": [
+        "Backgrounds",
+        "Generators",
+        "CSS"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "hypercolor",
+      "title": "Hypercolor",
+      "description": "Gradientes seleccionados listos para copiar como clases de Tailwind CSS.",
+      "url": "https://hypercolor.dev/",
+      "tags": [
+        "Backgrounds",
+        "Gradients",
+        "Tailwind"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "blobmaker",
+      "title": "Blobmaker",
+      "description": "Genera formas orgánicas aleatorias (blobs) en SVG ajustando complejidad y contraste.",
+      "url": "https://www.blobmaker.app/",
+      "tags": [
+        "Backgrounds",
+        "SVG",
+        "Shapes"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ],
   "tools": [
@@ -1647,18 +1778,6 @@ const resources = {
         "Collaborative"
       ],
       "pricing": "freemium"
-    },
-    {
-      "id": "mockup-world",
-      "title": "Mockup World",
-      "description": "Mockup World ofrece miles de mockups gratuitos para presentar diseños. Incluye dispositivos, packaging, ropa y más.",
-      "url": "https://www.mockupworld.co/",
-      "tags": [
-        "Tools",
-        "Mockups",
-        "Free"
-      ],
-      "pricing": "free"
     },
     {
       "id": "lottie-files",
@@ -1760,6 +1879,19 @@ const resources = {
       ],
       "pricing": "free",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "penpot",
+      "title": "Penpot",
+      "description": "Herramienta de diseño y prototipado open source basada en estándares web (SVG, CSS). Alternativa gratuita a Figma, también autoalojable.",
+      "url": "https://penpot.app/",
+      "tags": [
+        "Design",
+        "Prototyping",
+        "Open Source"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ],
   "components": [
@@ -2183,6 +2315,32 @@ const resources = {
       ],
       "pricing": "free",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "saas-landing-page",
+      "title": "SaaS Landing Page",
+      "description": "Galería de landing pages de productos SaaS organizadas por sección: héroes, pricing, testimonios y más.",
+      "url": "https://saaslandingpage.com/",
+      "tags": [
+        "Inspiration",
+        "SaaS",
+        "Landing Pages"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "minimal-gallery",
+      "title": "Minimal Gallery",
+      "description": "Selección de webs minimalistas y bien diseñadas, actualizada a diario.",
+      "url": "https://minimal.gallery/",
+      "tags": [
+        "Inspiration",
+        "Minimal",
+        "Web"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ],
   "librerias": [
@@ -2551,6 +2709,32 @@ const resources = {
       ],
       "pricing": "freemium",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "stitch",
+      "title": "Stitch",
+      "description": "Herramienta de Google que genera diseños de interfaz y su código front-end a partir de un prompt o un boceto.",
+      "url": "https://stitch.withgoogle.com/",
+      "tags": [
+        "AI",
+        "UI Design",
+        "Google"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "uizard",
+      "title": "Uizard",
+      "description": "Diseña prototipos de apps y webs con IA a partir de texto, capturas o bocetos a mano.",
+      "url": "https://uizard.io/",
+      "tags": [
+        "AI",
+        "Prototyping",
+        "Wireframes"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
     }
   ],
   "mockups": [
@@ -2618,6 +2802,134 @@ const resources = {
       ],
       "pricing": "paid",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "placeit",
+      "title": "Placeit",
+      "description": "Miles de mockups, plantillas de vídeo y diseños de marca editables online, sin Photoshop.",
+      "url": "https://placeit.net/",
+      "tags": [
+        "Mockups",
+        "Templates",
+        "Branding"
+      ],
+      "pricing": "paid",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mockey",
+      "title": "Mockey",
+      "description": "Generador de mockups con IA para productos, dispositivos y ropa, con muchas plantillas gratuitas.",
+      "url": "https://mockey.ai/",
+      "tags": [
+        "Mockups",
+        "AI",
+        "Products"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "graphicburger",
+      "title": "GraphicBurger",
+      "description": "Mockups PSD, UI kits e iconos gratuitos de calidad para uso personal y comercial.",
+      "url": "https://graphicburger.com/",
+      "tags": [
+        "Mockups",
+        "PSD",
+        "Freebies"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "pixelbuddha",
+      "title": "Pixelbuddha",
+      "description": "Mockups, fuentes y gráficos creados por diseñadores, con una sección gratuita amplia.",
+      "url": "https://pixelbuddha.net/",
+      "tags": [
+        "Mockups",
+        "PSD",
+        "Templates"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "angle",
+      "title": "Angle",
+      "description": "Mockups de dispositivos en Figma y Sketch con perspectivas y ángulos listos para tus pantallas.",
+      "url": "https://angle.sh/",
+      "tags": [
+        "Mockups",
+        "Figma",
+        "Devices"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "pixeden",
+      "title": "Pixeden",
+      "description": "Mockups PSD de packaging, papelería y dispositivos, con una colección gratuita.",
+      "url": "https://www.pixeden.com/",
+      "tags": [
+        "Mockups",
+        "PSD",
+        "Packaging"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mockup-free",
+      "title": "Mockup Free",
+      "description": "Directorio de mockups PSD gratuitos organizados por categoría: dispositivos, papelería, ropa y más.",
+      "url": "https://mockupfree.co/",
+      "tags": [
+        "Mockups",
+        "PSD",
+        "Free"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mockups-design",
+      "title": "Mockups Design",
+      "description": "Mockups PSD premium gratuitos de descarga directa: dispositivos, papelería, packaging y ropa.",
+      "url": "https://mockups-design.com/",
+      "tags": [
+        "Mockups",
+        "PSD",
+        "Free"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mockup-world",
+      "title": "Mockup World",
+      "description": "Mockup World ofrece miles de mockups gratuitos para presentar diseños. Incluye dispositivos, packaging, ropa y más.",
+      "url": "https://www.mockupworld.co/",
+      "tags": [
+        "Tools",
+        "Mockups",
+        "Free"
+      ],
+      "pricing": "free"
+    },
+    {
+      "id": "ls-graphics",
+      "title": "Ls.graphics",
+      "description": "Ls.graphics ofrece mockups y ilustraciones de alta calidad para presentaciones profesionales. Su colección incluye recursos tanto gratuitos como premium para diferentes necesidades de diseño.",
+      "url": "https://www.ls.graphics/",
+      "tags": [
+        "Illustrations",
+        "Mockups",
+        "Premium"
+      ],
+      "pricing": "freemium"
     }
   ],
   "templates": [
@@ -2698,6 +3010,123 @@ const resources = {
       ],
       "pricing": "paid",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "start-bootstrap",
+      "title": "Start Bootstrap",
+      "description": "Plantillas y temas de Bootstrap gratuitos y open source: landings, portfolios, dashboards y blogs.",
+      "url": "https://startbootstrap.com/",
+      "tags": [
+        "Templates",
+        "Bootstrap",
+        "Open Source"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "tailwind-awesome",
+      "title": "Tailwind Awesome",
+      "description": "Directorio curado de plantillas, UI kits y componentes hechos con Tailwind CSS.",
+      "url": "https://www.tailwindawesome.com/",
+      "tags": [
+        "Templates",
+        "Tailwind",
+        "Directory"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "themewagon",
+      "title": "ThemeWagon",
+      "description": "Plantillas HTML, Bootstrap, React y Tailwind, con cientos gratuitas.",
+      "url": "https://themewagon.com/",
+      "tags": [
+        "Templates",
+        "Bootstrap",
+        "React"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "framer-marketplace",
+      "title": "Framer Marketplace",
+      "description": "Plantillas, componentes y plugins para Framer, muchos gratuitos y listos para publicar.",
+      "url": "https://www.framer.com/marketplace/",
+      "tags": [
+        "Templates",
+        "Framer",
+        "No-code"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "webflow-templates",
+      "title": "Webflow Templates",
+      "description": "Marketplace oficial de plantillas de Webflow para portfolios, SaaS, blogs y e-commerce.",
+      "url": "https://webflow.com/templates",
+      "tags": [
+        "Templates",
+        "Webflow",
+        "No-code"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "hugo-themes",
+      "title": "Hugo Themes",
+      "description": "Directorio oficial de temas para el generador de sitios estáticos Hugo.",
+      "url": "https://themes.gohugo.io/",
+      "tags": [
+        "Templates",
+        "Hugo",
+        "Static"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "shadcnblocks",
+      "title": "Shadcnblocks",
+      "description": "Bloques y plantillas listos para copiar construidos con shadcn/ui y Tailwind.",
+      "url": "https://www.shadcnblocks.com/",
+      "tags": [
+        "Templates",
+        "shadcn",
+        "Blocks"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "landingfolio",
+      "title": "Landingfolio",
+      "description": "Inspiración y componentes de landing pages con plantillas para Figma y Tailwind.",
+      "url": "https://www.landingfolio.com/",
+      "tags": [
+        "Templates",
+        "Landing Pages",
+        "Inspiration"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "colorlib-templates",
+      "title": "Colorlib Templates",
+      "description": "Cientos de plantillas HTML gratuitas de Colorlib para casi cualquier tipo de web.",
+      "url": "https://colorlib.com/wp/templates/",
+      "tags": [
+        "Templates",
+        "HTML",
+        "Bootstrap"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ],
   "3d": [
@@ -2765,6 +3194,136 @@ const resources = {
       ],
       "pricing": "freemium",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "vectary",
+      "title": "Vectary",
+      "description": "Herramienta de diseño 3D en el navegador para crear escenas, mockups y visores interactivos.",
+      "url": "https://www.vectary.com/",
+      "tags": [
+        "3D",
+        "Web",
+        "Design"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "poly-pizza",
+      "title": "Poly Pizza",
+      "description": "Miles de modelos 3D low poly gratuitos, la mayoría con licencia CC0.",
+      "url": "https://poly.pizza/",
+      "tags": [
+        "3D",
+        "Low Poly",
+        "Models"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "kenney",
+      "title": "Kenney",
+      "description": "Packs de assets 2D y 3D con licencia CC0, muy usados en prototipos y juegos.",
+      "url": "https://kenney.nl/assets",
+      "tags": [
+        "3D",
+        "Game Assets",
+        "CC0"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "ambientcg",
+      "title": "ambientCG",
+      "description": "Texturas PBR, HDRIs y modelos con licencia CC0 para cualquier uso.",
+      "url": "https://ambientcg.com/",
+      "tags": [
+        "3D",
+        "Textures",
+        "PBR"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "quaternius",
+      "title": "Quaternius",
+      "description": "Packs de modelos 3D low poly gratuitos: personajes animados, naturaleza, vehículos y más.",
+      "url": "https://quaternius.com/",
+      "tags": [
+        "3D",
+        "Low Poly",
+        "Characters"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mixamo",
+      "title": "Mixamo",
+      "description": "Servicio gratuito de Adobe para riggear personajes 3D y aplicarles miles de animaciones.",
+      "url": "https://www.mixamo.com/",
+      "tags": [
+        "3D",
+        "Animation",
+        "Characters"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "womp",
+      "title": "Womp",
+      "description": "Modelado 3D sencillo en el navegador basado en formas blandas, pensado para empezar sin experiencia.",
+      "url": "https://womp.com/",
+      "tags": [
+        "3D",
+        "Modeling",
+        "Beginner"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "free3d",
+      "title": "Free3D",
+      "description": "Biblioteca con miles de modelos 3D gratuitos en formatos OBJ, FBX, Blend y más.",
+      "url": "https://free3d.com/",
+      "tags": [
+        "3D",
+        "Models",
+        "Library"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "meshy",
+      "title": "Meshy",
+      "description": "Genera modelos 3D texturizados a partir de texto o imágenes con IA.",
+      "url": "https://www.meshy.ai/",
+      "tags": [
+        "3D",
+        "AI",
+        "Generation"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "fab",
+      "title": "Fab",
+      "description": "Marketplace de Epic Games con modelos, materiales y assets 3D, con contenido gratuito cada semana.",
+      "url": "https://www.fab.com/",
+      "tags": [
+        "3D",
+        "Marketplace",
+        "Assets"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
     }
   ],
   "hosting": [
@@ -2845,6 +3404,136 @@ const resources = {
       ],
       "pricing": "freemium",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "firebase-hosting",
+      "title": "Firebase Hosting",
+      "description": "Hosting de Google con CDN global, SSL y despliegues desde la CLI, con plan gratuito.",
+      "url": "https://firebase.google.com/products/hosting",
+      "tags": [
+        "Hosting",
+        "Google",
+        "CDN"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "surge",
+      "title": "Surge",
+      "description": "Publica webs estáticas desde la terminal con un solo comando.",
+      "url": "https://surge.sh/",
+      "tags": [
+        "Hosting",
+        "Static",
+        "CLI"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "koyeb",
+      "title": "Koyeb",
+      "description": "Plataforma serverless para desplegar apps, APIs y contenedores en todo el mundo.",
+      "url": "https://www.koyeb.com/",
+      "tags": [
+        "Hosting",
+        "Serverless",
+        "Containers"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "deno-deploy",
+      "title": "Deno Deploy",
+      "description": "Despliega JavaScript y TypeScript en el edge en segundos, con plan gratuito generoso.",
+      "url": "https://deno.com/deploy",
+      "tags": [
+        "Hosting",
+        "Edge",
+        "JavaScript"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "supabase",
+      "title": "Supabase",
+      "description": "Backend completo sobre Postgres: base de datos, autenticación, almacenamiento y funciones.",
+      "url": "https://supabase.com/",
+      "tags": [
+        "Backend",
+        "Postgres",
+        "Auth"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "neon",
+      "title": "Neon",
+      "description": "Postgres serverless con ramas de base de datos y escalado a cero, con plan gratuito.",
+      "url": "https://neon.com/",
+      "tags": [
+        "Database",
+        "Postgres",
+        "Serverless"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "coolify",
+      "title": "Coolify",
+      "description": "Alternativa open source y autoalojada a Vercel, Netlify y Heroku para tu propio servidor.",
+      "url": "https://coolify.io/",
+      "tags": [
+        "Hosting",
+        "Self-hosted",
+        "Open Source"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "fly-io",
+      "title": "Fly.io",
+      "description": "Ejecuta apps y bases de datos cerca de tus usuarios en regiones de todo el mundo. Pago por uso.",
+      "url": "https://fly.io/",
+      "tags": [
+        "Hosting",
+        "Containers",
+        "Global"
+      ],
+      "pricing": "paid",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "gitlab-pages",
+      "title": "GitLab Pages",
+      "description": "Publica webs estáticas desde un repositorio de GitLab con CI/CD integrado.",
+      "url": "https://docs.gitlab.com/user/project/pages/",
+      "tags": [
+        "Hosting",
+        "Static",
+        "GitLab"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "heroku",
+      "title": "Heroku",
+      "description": "La plataforma PaaS clásica para desplegar aplicaciones con git push.",
+      "url": "https://www.heroku.com/",
+      "tags": [
+        "Hosting",
+        "PaaS",
+        "Backend"
+      ],
+      "pricing": "paid",
+      "addedAt": "2026-11-30"
     }
   ],
   "apis": [
@@ -2925,6 +3614,136 @@ const resources = {
       ],
       "pricing": "free",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "tmdb-api",
+      "title": "TMDB API",
+      "description": "API gratuita de The Movie Database con datos de películas, series, actores e imágenes.",
+      "url": "https://developer.themoviedb.org/docs",
+      "tags": [
+        "APIs",
+        "Movies",
+        "Data"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "nasa-apis",
+      "title": "NASA APIs",
+      "description": "APIs públicas de la NASA: imagen astronómica del día, fotos de Marte, asteroides y más.",
+      "url": "https://api.nasa.gov/",
+      "tags": [
+        "APIs",
+        "Space",
+        "Images"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "rick-and-morty-api",
+      "title": "Rick and Morty API",
+      "description": "API REST y GraphQL con personajes, lugares y episodios de Rick and Morty. Ideal para practicar.",
+      "url": "https://rickandmortyapi.com/",
+      "tags": [
+        "APIs",
+        "Practice",
+        "GraphQL"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "dummyjson",
+      "title": "DummyJSON",
+      "description": "API falsa con productos, usuarios, carritos y autenticación para prototipos y pruebas.",
+      "url": "https://dummyjson.com/",
+      "tags": [
+        "APIs",
+        "Mock",
+        "Testing"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "random-user",
+      "title": "Random User",
+      "description": "Genera datos de usuarios aleatorios con nombre, foto, dirección y más, como un Lorem Ipsum de personas.",
+      "url": "https://randomuser.me/",
+      "tags": [
+        "APIs",
+        "Mock",
+        "Users"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "unsplash-api",
+      "title": "Unsplash API",
+      "description": "API oficial de Unsplash para buscar y mostrar fotos de alta calidad en tus apps.",
+      "url": "https://unsplash.com/developers",
+      "tags": [
+        "APIs",
+        "Images",
+        "Photos"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "hoppscotch",
+      "title": "Hoppscotch",
+      "description": "Cliente de APIs open source y ligero en el navegador para probar REST, GraphQL y WebSockets.",
+      "url": "https://hoppscotch.io/",
+      "tags": [
+        "APIs",
+        "Testing",
+        "Open Source"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "postman",
+      "title": "Postman",
+      "description": "Plataforma para diseñar, probar y documentar APIs, con colecciones compartidas.",
+      "url": "https://www.postman.com/",
+      "tags": [
+        "APIs",
+        "Testing",
+        "Collaboration"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "mockaroo",
+      "title": "Mockaroo",
+      "description": "Genera datos de prueba realistas en CSV, JSON o SQL y crea APIs mock.",
+      "url": "https://www.mockaroo.com/",
+      "tags": [
+        "APIs",
+        "Mock Data",
+        "Generator"
+      ],
+      "pricing": "freemium",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "nominatim",
+      "title": "Nominatim",
+      "description": "Geocodificación gratuita sobre OpenStreetMap: convierte direcciones en coordenadas y viceversa.",
+      "url": "https://nominatim.org/",
+      "tags": [
+        "APIs",
+        "Maps",
+        "Geocoding"
+      ],
+      "pricing": "free",
+      "addedAt": "2026-11-30"
     }
   ]
 };
