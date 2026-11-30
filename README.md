@@ -1,40 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# StackHub
 
-## Getting Started
+Directorio curado de recursos para diseño y desarrollo web: iconos, ilustraciones, fuentes, colores, componentes, librerías, hosting, APIs y herramientas de IA.
 
-First, run the development server:
+**Web:** https://stackhub-app.vercel.app
+
+## Funciones
+
+- Búsqueda global con `Ctrl K` / `⌘K` (o `/`) y página `/search?q=`.
+- Filtros por precio (Gratis · Freemium · De pago), etiqueta y orden en cada categoría.
+- Página propia para cada recurso (`/<categoría>/<id>`) con relacionados y datos estructurados.
+- Favoritos guardados en el navegador (`/favoritos`).
+- Etiqueta «Nuevo» para recursos añadidos en los últimos 45 días.
+
+## Desarrollo
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Añadir un recurso
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+1. Añade una entrada en la categoría correspondiente de [`data/resources.js`](data/resources.js):
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+   ```js
+   {
+     "id": "heroicons",              // único, en kebab-case
+     "title": "Heroicons",
+     "description": "Una o dos frases en español.",
+     "url": "https://heroicons.com/",
+     "tags": ["Icons", "SVG", "Tailwind"],
+     "pricing": "free",              // free | freemium | paid
+     "addedAt": "2026-11-29"         // activa la etiqueta «Nuevo»
+   }
+   ```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+2. Genera su imagen: `npm run capture-images` captura con Chrome/Edge headless las webs que aún no tienen `public/images/resources/<id>.webp` (1200×900, WebP). Para rehacer una: `npm run capture-images -- <id>`.
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for vercel.
+Las categorías se definen en [`data/categories.js`](data/categories.js).
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Script | Qué hace |
+| --- | --- |
+| `npm run capture-images` | Captura las imágenes que faltan |
+| `npm run check-links` | Comprueba que todos los enlaces responden (también corre cada lunes en GitHub Actions) |
+| `npm run build` | Build de producción + sitemap |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## Contribuir
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on vercel
-
-The easiest way to deploy your Next.js app is to use the [vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+Sugiere recursos desde [este formulario](https://github.com/davidvillard/StackHub/issues/new?template=nuevo-recurso.yml) o envía un pull request.

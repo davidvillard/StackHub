@@ -1,111 +1,87 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: var(--color-zinc-900);
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Scrollbar personalizado mejorado */
-html body ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-html body ::-webkit-scrollbar-track {
-  background: #1a1a1a;
-  border-radius: 10px;
-}
-
-html body ::-webkit-scrollbar-thumb {
-  background: linear-gradient(45deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.4));
-  border-radius: 10px;
-  border: 1px solid #333;
-  transition: all 0.3s ease;
-}
-
-html body ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(45deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.6));
-}
-
-/* Animaciones */
-@keyframes bounceSlow {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-15px);
-  }
-}
-
-.animate-bounceSlow {
-  animation: bounceSlow 2.5s infinite ease-in-out;
-}
-
-@keyframes bounceSlow2 {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-4px);
-  }
-}
-
-.animate-bounceSlow2 {
-  animation: bounceSlow2 2s infinite ease-in-out;
-}
-
-/* Tipografía Clash */
 @font-face {
-  font-family: 'Clash';
-  src: url('/custom/fonts/ClashDisplay-Variable.woff2') format('woff2'),
-       url('/custom/fonts/ClashDisplay-Variable.woff') format('woff');
+  font-family: "Clash";
+  src: url("/custom/fonts/ClashDisplay-Variable.woff2") format("woff2"),
+       url("/custom/fonts/ClashDisplay-Variable.woff") format("woff");
+  font-weight: 200 700;
   font-display: swap;
 }
 
-.clash {
-  font-family: 'Clash', sans-serif;
-  font-weight: 400;
-  letter-spacing: 0.03em;
+/* Design tokens: one dark theme, yellow reserved for accents and active states. */
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-display: "Clash", var(--font-geist-sans), sans-serif;
+
+  --color-bg: #0e0e10;
+  --color-surface: #16161a;
+  --color-surface-2: #1e1e23;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-line-strong: rgb(255 255 255 / 0.16);
+  --color-fg: #ededef;
+  --color-muted: #a1a1aa;
+  --color-subtle: #8b8b94;
+  --color-accent: #ffea00;
+  --color-accent-ink: #141400;
 }
 
-.clash-title {
-  font-family: 'Clash', sans-serif;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  background: linear-gradient(90deg, #fff, #ddd);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+/* In a layer so Tailwind utilities (e.g. outline-none) can override these. */
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  dialog:focus-visible {
+    outline: none;
+  }
 }
 
-/* Transiciones para el sidebar */
-.sidebar-transition {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 0.12);
+  border-radius: 999px;
+  border: 2px solid var(--color-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(255 255 255 / 0.22);
 }
 
-/* Efectos hover para items */
-.nav-item-hover {
-  transition: all 0.2s ease;
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+  backdrop-filter: blur(4px);
 }
 
-.nav-item-hover:hover {
-  transform: translateX(4px);
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float { animation: none; }
 }

@@ -1,0 +1,60 @@
+name: Sugerir recurso
+description: Propón un recurso para añadir a StackHub
+title: "[Recurso] "
+labels: ["nuevo-recurso"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Nombre
+      placeholder: "Ej.: Heroicons"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Enlace
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Categoría
+      options:
+        - Iconos
+        - Ilustraciones
+        - Imágenes
+        - Vídeos
+        - Fuentes
+        - Colores
+        - Fondos
+        - Logos
+        - Mockups
+        - 3D
+        - Inspiración
+        - Componentes
+        - Librerías
+        - Plantillas
+        - Hosting
+        - APIs
+        - Herramientas
+        - IA
+        - Otra (indícala abajo)
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Precio
+      options:
+        - Gratis
+        - Freemium
+        - De pago
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: ¿Por qué merece estar en StackHub?
+      description: Una o dos frases sobre qué ofrece.
