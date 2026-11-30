@@ -1,9 +1,8 @@
+import Link from "next/link";
 import { Plus } from "lucide-react";
 import SEO from "@/components/ui/Seo";
 import PageHeader, { Container } from "@/components/PageHeader";
 import { SUGGEST_URL } from "@/lib/resources";
-
-const CONTACT_EMAIL = "davidvillard6@gmail.com";
 
 const faqs = [
   {
@@ -38,7 +37,7 @@ const faqs = [
   },
   {
     question: "¿Cómo contacto?",
-    answer: `Escribe a ${CONTACT_EMAIL} o abre un issue en el repositorio de GitHub.`,
+    answer: "Desde la página de contacto (stackhub-app.vercel.app/contacto) o abriendo un issue en el repositorio de GitHub.",
   },
 ];
 
@@ -74,7 +73,7 @@ export default function FAQPage() {
           ))}
         </div>
         <div className="mt-12 flex flex-wrap gap-6 text-sm">
-          <a href={`mailto:${CONTACT_EMAIL}`} className="text-fg hover:text-accent">{CONTACT_EMAIL} →</a>
+          <Link href="/contacto" className="text-fg hover:text-accent">Contacto →</Link>
           <a href={SUGGEST_URL} target="_blank" rel="noopener noreferrer" className="text-fg hover:text-accent">Sugerir recurso →</a>
         </div>
       </Container>

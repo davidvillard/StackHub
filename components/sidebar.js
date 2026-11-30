@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/router";
 import { useEffect, useRef } from "react";
-import { Github, Heart, Home, Menu, MessageCircleQuestion, Plus, Search, X } from "lucide-react";
+import { Github, Heart, Home, Mail, Menu, MessageCircleQuestion, Plus, Search, X } from "lucide-react";
 import { categories, categoryCounts, groups, REPO_URL, SUGGEST_URL } from "@/lib/resources";
 import { useFavorites } from "@/lib/favorites";
 import { SearchTrigger, useOpenSearch } from "./SearchDialog";
@@ -68,6 +68,7 @@ function SidebarNav() {
       <div className="space-y-0.5 border-t border-line px-3 py-3">
         <NavItem href={SUGGEST_URL} icon={Plus} label="Sugerir recurso" external />
         <NavItem href="/faq" icon={MessageCircleQuestion} label="Ayuda" />
+        <NavItem href="/contacto" icon={Mail} label="Contacto" />
         <NavItem href={REPO_URL} icon={Github} label="GitHub" external />
       </div>
     </div>

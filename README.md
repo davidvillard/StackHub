@@ -19,6 +19,12 @@ npm install
 npm run dev
 ```
 
+El formulario de `/contacto` envía con [Web3Forms](https://web3forms.com). Define la clave en `.env.local` y en las variables de entorno de Vercel:
+
+```bash
+NEXT_PUBLIC_WEB3FORMS_KEY=tu-access-key
+```
+
 ## Añadir un recurso
 
 1. Añade una entrada en la categoría correspondiente de [`data/resources.js`](data/resources.js):
