@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useRouter } from "next/router";
 import { Search } from "lucide-react";
 import SEO from "@/components/ui/Seo";
@@ -9,17 +9,16 @@ import { searchResources } from "@/lib/search";
 
 export default function SearchPage() {
   const router = useRouter();
-  const [query, setQuery] = useState("");
-
-  // The page is static; the query arrives client-side once the router is ready.
-  useEffect(() => {
-    if (router.isReady) setQuery(typeof router.query.q === "string" ? router.query.q : "");
-  }, [router.isReady, router.query.q]);
+  // The URL seeds the query (known once the router is ready on a static page);
+  // after the first keystroke the local draft wins so typing never waits on the router.
+  const [draft, setDraft] = useState(null);
+  const urlQuery = router.isReady && typeof router.query.q === "string" ? router.query.q : "";
+  const query = draft ?? urlQuery;
 
   const results = useMemo(() => searchResources(allResources, query), [query]);
 
   const onChange = (value) => {
-    setQuery(value);
+    setDraft(value);
     router.replace({ pathname: "/search", query: value ? { q: value } : {} }, undefined, { shallow: true, scroll: false });
   };
 

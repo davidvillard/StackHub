@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { useRouter } from "next/router";
 import { CornerDownLeft, Search } from "lucide-react";
@@ -9,6 +9,7 @@ const SearchContext = createContext(() => {});
 export const useOpenSearch = () => useContext(SearchContext);
 
 const MAX_RESULTS = 8;
+const noopSubscribe = () => () => {};
 
 export function SearchProvider({ children }) {
   const dialogRef = useRef(null);
@@ -143,10 +144,13 @@ export function SearchProvider({ children }) {
 
 export function SearchTrigger({ className = "", large = false }) {
   const open = useOpenSearch();
-  const [shortcut, setShortcut] = useState("Ctrl K");
-  useEffect(() => {
-    if (/Mac|iPhone|iPad/.test(navigator.platform)) setShortcut("⌘K");
-  }, []);
+  // Server render can't know the OS; the client snapshot corrects it after hydration.
+  const isMac = useSyncExternalStore(
+    noopSubscribe,
+    () => /Mac|iPhone|iPad/.test(navigator.platform),
+    () => false
+  );
+  const shortcut = isMac ? "⌘K" : "Ctrl K";
   return (
     <button
       type="button"
