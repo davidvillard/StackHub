@@ -8,7 +8,7 @@ import { SUGGEST_URL } from "@/lib/resources";
 const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
 
 const fieldClass =
-  "w-full rounded-xl border border-line bg-surface px-4 py-3 text-base text-fg placeholder:text-subtle outline-none transition-colors focus:border-line-strong";
+  "w-full rounded-xl border border-line bg-surface px-4 py-3 text-base text-fg placeholder:text-subtle outline-none transition-[border-color,background-color,box-shadow] duration-200 hover:border-line-strong hover:bg-surface-2 focus:border-accent/60 focus:bg-surface-2 focus:shadow-[0_0_0_4px_rgb(255_234_0/0.12)]";
 
 export default function ContactPage() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
@@ -91,14 +91,23 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-medium text-accent-ink transition-opacity hover:opacity-90 disabled:opacity-60"
+                className="group inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-semibold text-accent-ink transition-[transform,box-shadow,opacity] duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_-6px_rgb(255_234_0/0.45)] active:translate-y-0 active:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:shadow-none"
               >
-                <Send size={18} />
+                <Send size={18} className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-disabled:translate-x-0 group-disabled:translate-y-0" />
                 {status === "sending" ? "Enviando…" : "Enviar mensaje"}
               </button>
-              <a href={SUGGEST_URL} target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-fg">
-                ¿Quieres proponer un recurso? Sugerir recurso →
-              </a>
+              <p className="text-sm text-subtle">
+                ¿Quieres proponer un recurso?{" "}
+                <a
+                  href={SUGGEST_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1 font-medium text-fg underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                >
+                  Sugerir recurso
+                  <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+                </a>
+              </p>
             </div>
           </form>
         )}

@@ -50,6 +50,12 @@
   dialog:focus-visible {
     outline: none;
   }
+
+  /* Tailwind v4 resets buttons to the default cursor. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
 }
 
 ::-webkit-scrollbar {
