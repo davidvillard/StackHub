@@ -27,7 +27,7 @@ export function Container({ children, className = "" }) {
 export default function PageHeader({ eyebrow, title, description, children }) {
   return (
     <header className="mb-10">
-      {eyebrow && <p className="mb-3 font-mono text-xs uppercase tracking-wider text-subtle">{eyebrow}</p>}
+      {eyebrow && <p className="mb-3 font-mono text-sm text-subtle">{eyebrow}</p>}
       <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">{title}</h1>
       {description && <p className="mt-4 max-w-2xl text-lg text-muted">{description}</p>}
       {children}

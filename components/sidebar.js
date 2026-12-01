@@ -11,7 +11,7 @@ function Logo() {
   return (
     <Link href="/" className="flex items-center gap-2.5" aria-label="StackHub, inicio">
       <Image src="/stackhub-3d.webp" alt="" width={30} height={32} priority />
-      <span className="font-display text-xl font-semibold tracking-wide">StackHub</span>
+      <span className="font-display text-xl font-semibold">StackHub</span>
     </Link>
   );
 }
@@ -26,11 +26,11 @@ function NavItem({ href, icon: Icon, label, count, external = false }) {
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       aria-current={active ? "page" : undefined}
-      className={`group flex items-center gap-3 rounded-lg px-2.5 py-1.5 text-[13.5px] transition-colors ${
+      className={`group flex items-center gap-3 rounded-lg px-2.5 py-1.5 text-sm transition-colors ${
         active ? "bg-surface-2 text-fg" : "text-muted hover:bg-surface hover:text-fg"
       }`}
     >
-      <Icon size={16} strokeWidth={1.8} className={active ? "text-accent" : "text-subtle group-hover:text-fg"} />
+      <Icon size={16} strokeWidth={1.5} className={active ? "text-accent" : "text-subtle group-hover:text-fg"} />
       <span className="flex-1 truncate">{label}</span>
       {count != null && <span className="font-mono text-[11px] text-subtle">{count}</span>}
     </Link>
@@ -52,8 +52,8 @@ function SidebarNav() {
           <NavItem href="/favoritos" icon={Heart} label="Favoritos" count={ids.length || null} />
         </div>
         {groups.map((g) => (
-          <div key={g.id} className="mt-5 px-1">
-            <p className="mb-1 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-subtle">{g.name}</p>
+          <div key={g.id} className="mt-6 px-1">
+            <p className="mb-2 px-2.5 text-xs font-medium text-subtle">{g.name}</p>
             <div className="space-y-0.5">
               {categories
                 .filter((c) => c.group === g.id)

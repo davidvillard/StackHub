@@ -8,7 +8,7 @@ import { SUGGEST_URL } from "@/lib/resources";
 const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
 
 const fieldClass =
-  "w-full rounded-xl border border-line bg-surface px-4 py-3 text-base text-fg placeholder:text-subtle outline-none transition-[border-color,background-color,box-shadow] duration-200 hover:border-line-strong hover:bg-surface-2 focus:border-accent/60 focus:bg-surface-2 focus:shadow-[0_0_0_4px_rgb(255_234_0/0.12)]";
+  "w-full rounded-xl border border-line bg-surface px-4 py-3 text-base text-fg placeholder:text-subtle outline-none transition-[border-color,background-color] duration-150 hover:border-line-strong hover:bg-surface-2 focus:border-accent/60 focus:bg-surface-2";
 
 export default function ContactPage() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
@@ -48,17 +48,16 @@ export default function ContactPage() {
       <SEO title="Contacto" description="Escribe al equipo de StackHub: dudas, sugerencias, colaboraciones o errores en algún recurso." />
       <Container className="max-w-2xl">
         <PageHeader
-          eyebrow="Contacto"
           title="Escríbenos"
           description="Dudas, colaboraciones o un enlace roto. Respondemos al email que indiques."
         />
 
         {status === "sent" ? (
           <div role="status" className="rounded-2xl border border-line bg-surface p-8 text-center">
-            <CheckCircle2 size={32} className="mx-auto mb-4 text-accent" />
+            <CheckCircle2 size={32} strokeWidth={1.5} className="mx-auto mb-4 text-muted" />
             <p className="text-lg font-medium">Mensaje enviado</p>
             <p className="mt-2 text-muted">Gracias por escribir. Te contestaremos lo antes posible.</p>
-            <button type="button" onClick={() => setStatus("idle")} className="mt-6 text-sm text-fg hover:text-accent">
+            <button type="button" onClick={() => setStatus("idle")} className="mt-6 text-sm text-muted transition-colors hover:text-fg">
               Enviar otro mensaje →
             </button>
           </div>
@@ -91,9 +90,9 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="group inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-semibold text-accent-ink transition-[transform,box-shadow,opacity] duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_-6px_rgb(255_234_0/0.45)] active:translate-y-0 active:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:shadow-none"
+                className="inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-medium text-accent-ink transition-[background-color,transform,opacity] duration-150 hover:bg-accent/90 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100"
               >
-                <Send size={18} className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-disabled:translate-x-0 group-disabled:translate-y-0" />
+                <Send size={18} />
                 {status === "sending" ? "Enviando…" : "Enviar mensaje"}
               </button>
               <p className="text-sm text-subtle">
@@ -102,10 +101,10 @@ export default function ContactPage() {
                   href={SUGGEST_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 font-medium text-fg underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                  className="group inline-flex items-center gap-1 font-medium text-fg underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-fg"
                 >
                   Sugerir recurso
-                  <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+                  <span aria-hidden="true" className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                 </a>
               </p>
             </div>

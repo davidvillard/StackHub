@@ -73,8 +73,8 @@ export default function FAQPage() {
           ))}
         </div>
         <div className="mt-12 flex flex-wrap gap-6 text-sm">
-          <Link href="/contacto" className="text-fg hover:text-accent">Contacto →</Link>
-          <a href={SUGGEST_URL} target="_blank" rel="noopener noreferrer" className="text-fg hover:text-accent">Sugerir recurso →</a>
+          <Link href="/contacto" className="text-fg transition-colors hover:text-muted">Contacto →</Link>
+          <a href={SUGGEST_URL} target="_blank" rel="noopener noreferrer" className="text-fg transition-colors hover:text-muted">Sugerir recurso →</a>
         </div>
       </Container>
     </>

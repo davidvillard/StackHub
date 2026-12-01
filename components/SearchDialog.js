@@ -160,7 +160,7 @@ export function SearchTrigger({ className = "", large = false }) {
       } ${className}`}
     >
       <Search size={large ? 20 : 16} className="shrink-0" />
-      <span className="flex-1 truncate">{large ? "Busca entre todos los recursos…" : "Buscar…"}</span>
+      <span className="flex-1 truncate">{large ? "Buscar recursos" : "Buscar"}</span>
       <kbd className="rounded border border-line px-1.5 py-0.5 font-mono text-[11px]">{shortcut}</kbd>
     </button>
   );

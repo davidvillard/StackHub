@@ -75,7 +75,7 @@ export default function ResourceBrowser({ resources, showCategory = false }) {
                 onClick={() => setTag(tag === t ? null : t)}
                 aria-pressed={tag === t}
                 className={`rounded-md px-2 py-1 text-xs transition-colors ${
-                  tag === t ? "bg-accent text-accent-ink" : "text-subtle hover:bg-surface hover:text-fg"
+                  tag === t ? "bg-fg text-bg" : "text-subtle hover:bg-surface hover:text-fg"
                 }`}
               >
                 #{t}

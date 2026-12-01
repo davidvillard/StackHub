@@ -41,7 +41,7 @@ export default function CategoryPage({ categoryId }) {
       <SEO title={`${category.name} gratis para diseño y desarrollo web`} description={description} jsonLd={jsonLd} />
       <Container>
         <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: category.name }]} />
-        <PageHeader eyebrow={`${resources.length} recursos`} title={category.name} description={category.description} />
+        <PageHeader title={category.name} description={category.description} />
         <ResourceBrowser resources={resources} />
       </Container>
     </>

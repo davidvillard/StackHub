@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Flag } from "lucide-react";
 import SEO from "@/components/ui/Seo";
 import { Breadcrumbs, Container } from "@/components/PageHeader";
-import { FavoriteButton, NewBadge, PricingBadge, ResourceGrid, trackVisit } from "@/components/ResourceCard";
+import { FavoriteButton, ResourceGrid, trackVisit } from "@/components/ResourceCard";
 import { allResources, getCategory, getRelated, getResource, PRICING, REPO_URL, resourcePath, SITE_URL } from "@/lib/resources";
 
 export default function ResourcePage({ categoryId, id }) {
@@ -61,7 +61,7 @@ export default function ResourcePage({ categoryId, id }) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackVisit(resource, "detail-image")}
-            className="group relative block aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-surface"
+            className="relative block aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-surface transition-colors hover:border-line-strong"
             aria-label={`Abrir ${resource.title}`}
           >
             <Image
@@ -70,29 +70,31 @@ export default function ResourcePage({ categoryId, id }) {
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 60vw"
-              className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+              className="object-cover object-top"
             />
           </a>
 
           <div className="flex flex-col">
-            <div className="mb-4 flex flex-wrap items-center gap-2">
-              <PricingBadge pricing={resource.pricing} />
-              {resource.isNew && <NewBadge />}
-            </div>
             <h1 className="font-display text-4xl font-semibold tracking-tight sm:text-5xl">{resource.title}</h1>
-            <p className="mt-2 font-mono text-sm text-subtle">{resource.domain}</p>
+            <p className="mt-2 font-mono text-sm text-subtle">
+              {resource.domain}
+              {resource.isNew && " · añadido recientemente"}
+            </p>
             <p className="mt-6 text-lg leading-relaxed text-muted">{resource.description}</p>
 
             <dl className="mt-8 grid grid-cols-2 gap-4 border-y border-line py-6 text-sm">
               <div>
                 <dt className="text-subtle">Categoría</dt>
                 <dd className="mt-1">
-                  <Link href={`/${category.id}`} className="text-fg hover:text-accent">{category.name}</Link>
+                  <Link href={`/${category.id}`} className="text-fg underline decoration-line underline-offset-4 transition-colors hover:decoration-fg">{category.name}</Link>
                 </dd>
               </div>
               <div>
                 <dt className="text-subtle">Precio</dt>
-                <dd className="mt-1 text-fg">{PRICING[resource.pricing].label}</dd>
+                <dd className="mt-1 flex items-center gap-1.5 text-fg">
+                  <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${PRICING[resource.pricing].dot}`} />
+                  {PRICING[resource.pricing].label}
+                </dd>
               </div>
               <div className="col-span-2">
                 <dt className="text-subtle">Etiquetas</dt>
@@ -110,7 +112,7 @@ export default function ResourcePage({ categoryId, id }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackVisit(resource, "detail-button")}
-                className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-semibold text-accent-ink transition-opacity hover:opacity-90"
+                className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-medium text-accent-ink transition-[background-color,transform] duration-150 hover:bg-accent/90 active:scale-[0.98]"
               >
                 Visitar {resource.title}
                 <ArrowUpRight size={18} />
